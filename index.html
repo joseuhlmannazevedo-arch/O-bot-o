@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Minha Aventura</title>
+</head>
+<body>
+    <main>
+        <div class="passo ativo" id="passo-0">
+            <p>Você encontrou um mapa antigo. Para onde deseja ir?</p>
+            <button class="btn-proximo" data-proximo="1">Ir para a floresta</button>
+            <button class="btn-proximo" data-proximo="2">Ir para a montanha</button>
+        </div>
+
+        <div class="passo" id="passo-1">
+            <p>Na floresta, você encontrou um baú trancado.</p>
+            <button class="btn-voltar" data-voltar="0">Voltar</button>
+        </div>
+
+        <div class="passo" id="passo-2">
+            <p>Na montanha, você avistou uma caverna misteriosa.</p>
+            <button class="btn-voltar" data-voltar="0">Voltar</button>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
